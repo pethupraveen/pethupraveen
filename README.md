@@ -9,8 +9,8 @@
 **Frontend:** React, Next.js, TypeScript, Tailwind CSS, D3.js/Recharts  
 **Backend:** Node.js, Python, PostgreSQL, Redis  
 **Analytics:** SQL, Looker/Tableau, Custom Dashboard Development  
-**E-commerce Platforms:** Shopify, Medusa, Stripe, Payment Integrations  
-**DevOps:** Vercel, Docker, GitHub Actions, CI/CD  
+**E-commerce Platforms:** Shopify, custom product page, Bulk SSP Updater for Shopify/Flipkart/Amazon
+**DevOps:** Vercel, Docker, GitHub Actions, CI/CD , API Data Collect 
 
 ---
 
